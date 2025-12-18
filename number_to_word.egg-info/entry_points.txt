@@ -1,0 +1,2 @@
+[console_scripts]
+number-to-word = module.number_to_word:main

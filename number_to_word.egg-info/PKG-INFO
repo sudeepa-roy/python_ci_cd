@@ -1,0 +1,4 @@
+Metadata-Version: 2.4
+Name: number-to-word
+Version: 0.1.0
+Summary: CLI tool to convert numbers to words

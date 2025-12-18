@@ -1,0 +1,4 @@
+pytest
+requests
+fastapi
+# pip install -r requirements.txt

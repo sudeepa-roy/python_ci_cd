@@ -1,0 +1,13 @@
+python module/number_to_word.py 42
+
+CI = “Does my code work?”
+run tests
+fail fast
+every change checked
+You already have this ✔
+
+CD = “What happens AFTER tests pass?”
+CD answers:
+Where does the code go?
+Who runs it?
+How is it delivered?

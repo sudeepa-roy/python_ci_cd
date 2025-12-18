@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+module/__init__.py
+module/number_to_word.py
+number_to_word.egg-info/PKG-INFO
+number_to_word.egg-info/SOURCES.txt
+number_to_word.egg-info/dependency_links.txt
+number_to_word.egg-info/entry_points.txt
+number_to_word.egg-info/top_level.txt
+test/test_number_to_word.py
+test/test_number_to_word_01.py

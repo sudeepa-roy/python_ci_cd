@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "number-to-word"
+version = "0.1.0"
+description = "CLI tool to convert numbers to words"
+
+[tool.setuptools.packages.find]
+include = ["module"]
+
+[project.scripts]
+number-to-word = "module.number_to_word:main"
